@@ -30,6 +30,7 @@ function App() {
 
   return (
     <div className="App">
+      <Toaster position="top-center" richColors />
       <BrowserRouter>
         <Routes>
           <Route
