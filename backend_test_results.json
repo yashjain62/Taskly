@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "total_tests": 6,
+    "passed_tests": 2,
+    "failed_tests": 4,
+    "success_rate": "33.3%"
+  },
+  "test_results": [
+    {
+      "test": "Root API Endpoint",
+      "success": true,
+      "details": "Status: 200, Expected: 200",
+      "timestamp": "2026-01-29T09:40:36.528086"
+    },
+    {
+      "test": "Boards Without Auth (Should Fail)",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2026-01-29T09:40:36.604659"
+    },
+    {
+      "test": "Create Board Without Auth (Should Fail)",
+      "success": false,
+      "details": "Status: 403, Expected: 401, Response: {'detail': 'Not authenticated'}",
+      "timestamp": "2026-01-29T09:40:36.644101"
+    },
+    {
+      "test": "Boards With Invalid Token (Should Fail)",
+      "success": true,
+      "details": "Status: 401, Expected: 401",
+      "timestamp": "2026-01-29T09:40:36.685131"
+    },
+    {
+      "test": "Get Tasks for Non-existent Board (Should Fail)",
+      "success": false,
+      "details": "Status: 401, Expected: 404, Response: {'detail': \"Invalid authentication: Wrong number of segments in token: b'fake_token_for_testing'\"}",
+      "timestamp": "2026-01-29T09:40:36.720943"
+    },
+    {
+      "test": "Delete Non-existent Task (Should Fail)",
+      "success": false,
+      "details": "Status: 401, Expected: 404, Response: {'detail': \"Invalid authentication: Wrong number of segments in token: b'fake_token_for_testing'\"}",
+      "timestamp": "2026-01-29T09:40:36.754086"
+    }
+  ],
+  "timestamp": "2026-01-29T09:40:36.754890"
+}
