@@ -3,6 +3,7 @@ import '@/App.css';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { auth } from './firebase';
 import { onAuthStateChanged } from 'firebase/auth';
+import { Toaster } from '@/components/ui/sonner';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';
 
