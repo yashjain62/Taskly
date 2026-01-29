@@ -260,7 +260,7 @@ const Dashboard = ({ user }) => {
                   <DialogHeader>
                     <DialogTitle>Create New Task</DialogTitle>
                   </DialogHeader>
-                  <div className="space-y-4 mt-4">
+                  <div className="space-y-4 mt-4" id="task-dialog-desc">
                     <Input
                       placeholder="Task title"
                       value={newTaskTitle}
@@ -268,6 +268,7 @@ const Dashboard = ({ user }) => {
                       onKeyPress={(e) => e.key === 'Enter' && createTask()}
                       data-testid="task-title-input"
                       className="bg-zinc-800 border-zinc-700 text-white"
+                      aria-describedby="task-dialog-desc"
                     />
                     <Button
                       onClick={createTask}
