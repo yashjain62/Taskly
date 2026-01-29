@@ -182,7 +182,7 @@ const Dashboard = ({ user }) => {
                 <DialogHeader>
                   <DialogTitle>Create New Board</DialogTitle>
                 </DialogHeader>
-                <div className="space-y-4 mt-4">
+                <div className="space-y-4 mt-4" id="board-dialog-desc">
                   <Input
                     placeholder="Board name"
                     value={newBoardName}
@@ -190,6 +190,7 @@ const Dashboard = ({ user }) => {
                     onKeyPress={(e) => e.key === 'Enter' && createBoard()}
                     data-testid="board-name-input"
                     className="bg-zinc-800 border-zinc-700 text-white"
+                    aria-describedby="board-dialog-desc"
                   />
                   <Button
                     onClick={createBoard}
